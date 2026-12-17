@@ -2,7 +2,7 @@
 
 A personal study-planning website built with HTML, CSS, and JavaScript.
 
-Open `index.html` in a browser to start. Pages: Dashboard, Timetable, About.
+Open `index.html` in a browser to start. Pages: Dashboard, Timetable, Reading Library, About.
 
 ## Features
 - Adjustable focus timer and presets
@@ -19,3 +19,4 @@ Open this folder in Visual Studio Code. Install the Live Server extension if ava
 - Read in the website, move between chapters, and mark chapters complete
 - Continue at the saved chapter and keep a personal note in this browser
 - No download button is provided
+
